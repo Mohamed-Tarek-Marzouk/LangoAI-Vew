@@ -1,0 +1,826 @@
+{
+  "grammar": [
+    {
+      "questionText": "Which sentence is grammatically correct?",
+      "options": [
+        "She don't like coffee.",
+        "She doesn't likes coffee.",
+        "She doesn't like coffee.",
+        "She no like coffee."
+      ],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "Choose the correct past tense of 'go'.",
+      "options": [
+        "Goed",
+        "Gone",
+        "Went",
+        "Going"
+      ],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "There ___ many people at the party last night.",
+      "options": [
+        "is",
+        "was",
+        "are",
+        "were"
+      ],
+      "correctAnswerIndex": 3
+    },
+    {
+      "questionText": "I haven't seen him ___ last year.",
+      "options": [
+        "since",
+        "for",
+        "from",
+        "at"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "This is ___ interesting book.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "any"
+      ],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "If I ___ you, I would study harder.",
+      "options": [
+        "am",
+        "was",
+        "were",
+        "be"
+      ],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "The package will be delivered ___ Monday.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "by"
+      ],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "She is much ___ than her brother.",
+      "options": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Can you tell me where ___?",
+      "options": [
+        "is the station",
+        "the station is",
+        "is station",
+        "station is"
+      ],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "You ___ smoke in the hospital.",
+      "options": [
+        "must not",
+        "don't have to",
+        "needn't",
+        "should"
+      ],
+      "correctAnswerIndex": 0
+    }
+  ],
+  "reading": {
+    "passage": "Telemedicine allows health care professionals to evaluate, diagnose, and treat patients at a distance using telecommunications technology. The approach has been through a striking evolution in the last decade and it is becoming an increasingly important part of the American healthcare infrastructure. While it offers convenience, concerns about data security and the lack of physical examination remain significant challenges.",
+    "questions": [
+      {
+        "questionText": "What is the main purpose of telemedicine?",
+        "options": [
+          "To make healthcare more expensive.",
+          "To provide healthcare from a distance.",
+          "To replace all in-person doctor visits.",
+          "To sell telecommunications technology."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "According to the passage, telemedicine is becoming...",
+        "options": [
+          "less common.",
+          "a minor part of healthcare.",
+          "a more vital part of healthcare.",
+          "obsolete due to new technology."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "Which of the following is mentioned as an advantage of telemedicine?",
+        "options": [
+          "It is always cheaper.",
+          "It offers better data security.",
+          "It provides convenience.",
+          "It includes physical examinations."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "What are the two main challenges mentioned in the passage?",
+        "options": [
+          "Cost and availability.",
+          "Patient resistance and doctor training.",
+          "Data security and lack of physical examination.",
+          "Slow internet and old technology."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "The word 'evaluate' in the passage is closest in meaning to...",
+        "options": [
+          "ignore",
+          "assess",
+          "operate",
+          "argue"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "The passage suggests that the use of telemedicine has...",
+        "options": [
+          "remained the same for years.",
+          "decreased recently.",
+          "grown significantly over the past 10 years.",
+          "been perfected without any issues."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "The term 'infrastructure' refers to the...",
+        "options": [
+          "doctors and nurses.",
+          "basic systems and services.",
+          "government regulations.",
+          "cost of treatment."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "What does 'at a distance' mean in the context of the passage?",
+        "options": [
+          "Very quickly.",
+          "With great difficulty.",
+          "In a different physical location.",
+          "Using a new method."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "The passage is mainly about...",
+        "options": [
+          "The history of medicine.",
+          "The technology behind telemedicine.",
+          "An overview of telemedicine's role and challenges.",
+          "A debate on whether telemedicine is effective."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "The word 'striking' is used to mean...",
+        "options": [
+          "violent",
+          "unnoticeable",
+          "minor",
+          "remarkable"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  "listening": {
+    "transcript": "Good morning, team. Just a quick update on the Q3 project. The client has requested we move the deadline up to next Friday. I know this is a tight turnaround, but I'm confident we can manage it if we prioritize our tasks effectively. I've rescheduled the team meeting to 2 PM today to discuss the new timeline.",
+    "questions": [
+      {
+        "questionText": "What is the main topic of the announcement?",
+        "options": [
+          "A new project.",
+          "A change in a project deadline.",
+          "The cancellation of a project.",
+          "A team party."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "What did the client request?",
+        "options": [
+          "More features.",
+          "A lower price.",
+          "An earlier deadline.",
+          "A new project manager."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "What is the speaker's attitude towards the new deadline?",
+        "options": [
+          "Pessimistic and worried.",
+          "Angry and frustrated.",
+          "Indifferent and uncaring.",
+          "Confident and optimistic."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "questionText": "What does 'tight turnaround' mean?",
+        "options": [
+          "A long time to complete a task.",
+          "A difficult task.",
+          "A short amount of time to complete a task.",
+          "An easy task."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "What action did the speaker take?",
+        "options": [
+          "Cancelled the team meeting.",
+          "Hired more people.",
+          "Rescheduled the team meeting.",
+          "Asked the client for more time."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "When is the new deadline?",
+        "options": [
+          "This Friday.",
+          "Next Friday.",
+          "In two weeks.",
+          "The end of the month."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "What is the key to meeting the new deadline, according to the speaker?",
+        "options": [
+          "Working overtime.",
+          "Getting help from another team.",
+          "Ignoring other projects.",
+          "Prioritizing tasks effectively."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "questionText": "What time is the rescheduled meeting?",
+        "options": [
+          "9 AM",
+          "10 AM",
+          "2 PM",
+          "Next Friday"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "Who is the speaker likely addressing?",
+        "options": [
+          "The client.",
+          "The company CEO.",
+          "Their project team.",
+          "A new employee."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "The word 'confident' means...",
+        "options": [
+          "unsure",
+          "certain",
+          "afraid",
+          "confused"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  "specialized": {
+    "engineering": [
+      {
+        "questionText": "In programming, what does 'API' stand for?",
+        "options": [
+          "Application Programming Interface",
+          "Advanced Program Integration",
+          "Application Process Information",
+          "Automated Programming aInstruction"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "questionText": "A 'bug' in a software context refers to...",
+        "options": [
+          "A feature that is working as intended.",
+          "An error or flaw in the code.",
+          "A type of computer virus.",
+          "A security feature."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "What is 'version control' used for?",
+        "options": [
+          "To control the software version seen by users.",
+          "To manage changes to code over time.",
+          "To control the programming language version.",
+          "To check for viruses in the code."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "The term 'deployment' means...",
+        "options": [
+          "Writing the initial code.",
+          "Finding and fixing bugs.",
+          "Making software available for use.",
+          "Designing the user interface."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "What is a 'framework' in software development?",
+        "options": [
+          "A type of database.",
+          "A hardware component.",
+          "A specific programming language.",
+          "A pre-written set of code for building applications."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "questionText": "'Refactoring' code means...",
+        "options": [
+          "Deleting the code and starting over.",
+          "Adding a new feature.",
+          "Restructuring existing code without changing its external behavior.",
+          "Testing the code for bugs."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "What does 'UI' stand for?",
+        "options": [
+          "User Interaction",
+          "Universal Interface",
+          "User Instruction",
+          "User Interface"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "questionText": "A 'pull request' is a common feature of which platform?",
+        "options": [
+          "Project management tools like Jira.",
+          "Code collaboration platforms like GitHub.",
+          "Communication tools like Slack.",
+          "Design tools like Figma."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "Which term describes a software development methodology?",
+        "options": [
+          "Algorithm",
+          "Compiler",
+          "Agile",
+          "SDK"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "When you 'commit' code, you are...",
+        "options": [
+          "Deleting it permanently.",
+          "Saving your changes to the local repository.",
+          "Running the code on a server.",
+          "Asking a teammate for a review."
+        ],
+        "correctAnswerIndex": 1
+      }
+    ],
+    "medicine": [
+      {
+        "questionText": "What does 'BP' commonly stand for in a medical context?",
+        "options": [
+          "Blood Pressure",
+          "Body Part",
+          "Before Procedure",
+          "Bacterial Pneumonia"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "questionText": "A 'prognosis' refers to...",
+        "options": [
+          "The cause of a disease.",
+          "A list of symptoms.",
+          "The likely course or outcome of a disease.",
+          "The prescribed medication."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "If a symptom is 'acute', it is...",
+        "options": [
+          "Long-lasting and persistent.",
+          "Not very serious.",
+          "Related to the heart.",
+          "Sudden in onset and severe."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "questionText": "What is a 'biopsy'?",
+        "options": [
+          "A type of imaging scan like an X-ray.",
+          "A non-invasive treatment.",
+          "The removal of tissue for examination.",
+          "A type of blood test."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "The term 'outpatient' refers to a patient who...",
+        "options": [
+          "Is treated and stays in the hospital overnight.",
+          "Receives medical treatment without being admitted to a hospital.",
+          "Has left the hospital against medical advice.",
+          "Is visiting another country for treatment."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "'Stat' is a common medical abbreviation meaning...",
+        "options": [
+          "Statistics",
+          "Stable",
+          "Immediately",
+          "Start treatment"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "What does 'NPO' mean?",
+        "options": [
+          "No Previous Operations",
+          "Nothing by mouth",
+          "Normal Post-Operation",
+          "New Patient Only"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "The 'differential diagnosis' is a process of...",
+        "options": [
+          "Choosing the cheapest treatment.",
+          "Differentiating between two or more conditions which could be causing the symptoms.",
+          "Informing the patient of their diagnosis.",
+          "Prescribing a different medication."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "A 'suture' is used to...",
+        "options": [
+          "Administer medication.",
+          "View internal organs.",
+          "Close a wound or incision.",
+          "Measure blood sugar levels."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "'Chronic' pain is pain that...",
+        "options": [
+          "Is very severe but short-lived.",
+          "Is easily treated.",
+          "Persists for a long period.",
+          "Occurs only in the morning."
+        ],
+        "correctAnswerIndex": 2
+      }
+    ],
+    "business": [
+      {
+        "questionText": "What does 'ROI' stand for in a business context?",
+        "options": [
+          "Rate of Inflation",
+          "Return on Investment",
+          "Risk of Insolvency",
+          "Revenue on Interest"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "A 'stakeholder' is...",
+        "options": [
+          "Only a person who owns shares in the company.",
+          "Any party that has an interest in a company and can either affect or be affected by the business.",
+          "The primary customer of a business.",
+          "A member of the board of directors."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "What is 'B2B' an abbreviation for?",
+        "options": [
+          "Back to Basics",
+          "Business to Business",
+          "Buy to Build",
+          "Board to Board"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "The term 'value proposition' refers to...",
+        "options": [
+          "The total value of a company's assets.",
+          "A promise of value to be delivered, communicated, and acknowledged.",
+          "The price proposed by a supplier.",
+          "The company's mission statement."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "'SWOT' analysis is used to evaluate...",
+        "options": [
+          "Employee performance.",
+          "Financial statements.",
+          "A company's competitive position.",
+          "Supply chain efficiency."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "A 'niche market' is...",
+        "options": [
+          "The largest market for a product.",
+          "A new market that has not been explored.",
+          "A small, specialized segment of the market.",
+          "A market with no competition."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "What does 'leverage' mean in a financial context?",
+        "options": [
+          "Using borrowed capital to increase the potential return of an investment.",
+          "Selling company assets to raise cash.",
+          "The power to influence people.",
+          "A type of business insurance."
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "questionText": "An 'agenda' for a meeting is...",
+        "options": [
+          "A summary of what was discussed.",
+          "A list of attendees.",
+          "A list of topics to be discussed.",
+          "The location of the meeting."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "What is a 'liability' on a balance sheet?",
+        "options": [
+          "An asset owned by the company.",
+          "The company's total revenue.",
+          "A legal responsibility or obligation.",
+          "An amount of money a company owes to others."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "questionText": "'Scalability' refers to a company's ability to...",
+        "options": [
+          "Maintain profitability.",
+          "Handle increased workload or growth.",
+          "Attract new investors.",
+          "Comply with regulations."
+        ],
+        "correctAnswerIndex": 1
+      }
+    ],
+    "academic": [
+      {
+        "questionText": "What is a 'thesis statement' in an essay?",
+        "options": [
+          "The first sentence of the introduction.",
+          "A summary of the main point or claim of the essay.",
+          "A list of sources used in the essay.",
+          "The concluding paragraph."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "'Peer review' is a process where...",
+        "options": [
+          "Students grade their own work.",
+          "A teacher reviews a student's work.",
+          "Scholars evaluate the work of their peers in the same field.",
+          "The public can comment on a research paper."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "To 'cite' a source means to...",
+        "options": [
+          "Summarize its main ideas.",
+          "Disagree with its conclusion.",
+          "Quote it directly in your text.",
+          "Give credit to the original author and publication."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "questionText": "What is 'plagiarism'?",
+        "options": [
+          "Using a source without citing it.",
+          "Disagreeing with a source.",
+          "Forgetting to add a bibliography.",
+          "Citing a source incorrectly."
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "questionText": "A 'hypothesis' is...",
+        "options": [
+          "A proven fact.",
+          "A concluding summary.",
+          "A proposed explanation made on the basis of limited evidence as a starting point for further investigation.",
+          "The final result of an experiment."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "What does 'qualitative research' primarily focus on?",
+        "options": [
+          "Numerical data and statistics.",
+          "Non-numerical data, such as interviews, observations, and texts.",
+          "The speed of an experiment.",
+          "The cost of a research project."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "A 'prerequisite' for a course is...",
+        "options": [
+          "An optional recommended course.",
+          "The final exam for the course.",
+          "A course that must be taken before another course.",
+          "The textbook for the course."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "The 'abstract' of a research paper is...",
+        "options": [
+          "The full introduction.",
+          "The list of references.",
+          "A brief summary of the paper's contents.",
+          "The author's biography."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "If a source is 'credible', it is...",
+        "options": [
+          "Easy to read.",
+          "Available online for free.",
+          "Written by a famous person.",
+          "Trustworthy and believable."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "questionText": "What is a 'syllabus'?",
+        "options": [
+          "A student's final grade report.",
+          "A collection of all lecture notes.",
+          "An outline of the subjects in a course of study or teaching.",
+          "A list of all students enrolled in a class."
+        ],
+        "correctAnswerIndex": 2
+      }
+    ],
+    "freelance": [
+      {
+        "questionText": "An 'invoice' is a document that...",
+        "options": [
+          "Is a contract for future work.",
+          "Summarizes a freelancer's skills.",
+          "Lists goods or services provided and requests payment.",
+          "Is a legally binding agreement."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "What is a 'portfolio' for a freelancer?",
+        "options": [
+          "A business bank account.",
+          "A collection of past work samples.",
+          "A list of potential clients.",
+          "A daily work schedule."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "When you send a 'proposal' to a potential client, you are...",
+        "options": [
+          "Sending them the final bill.",
+          "Outlining the work you will do, the timeline, and the cost.",
+          "Asking for a job recommendation.",
+          "Cancelling the project."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "A 'scope of work' (SOW) document...",
+        "options": [
+          "Is the same as an invoice.",
+          "Is a freelancer's resume.",
+          "Details the specific tasks, deliverables, and boundaries of a project.",
+          "Tracks the hours worked on a project."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "questionText": "What does 'net-30' on an invoice mean?",
+        "options": [
+          "The client has 30 hours to pay.",
+          "Payment is due immediately.",
+          "A 30% discount is applied.",
+          "Full payment is due within 30 days of the invoice date."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "questionText": "A 'retainer' is an agreement where a client...",
+        "options": [
+          "Pays for a project only after it is completed.",
+          "Pays a fixed fee in advance to secure a freelancer's services for a set period.",
+          "Hires a freelancer as a full-time employee.",
+          "Gets a discount for paying early."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "What is 'cold pitching'?",
+        "options": [
+          "Presenting a project idea in a cold room.",
+          "Contacting a potential client you have no prior relationship with.",
+          "Asking a current client for more work.",
+          "Finalizing a pitch to a client."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "A 'deliverable' is...",
+        "options": [
+          "The final invoice.",
+          "A tangible or intangible good or service produced as a result of a project.",
+          "A project meeting.",
+          "A client's feedback."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "Why is 'networking' important for freelancers?",
+        "options": [
+          "It is a contractual requirement.",
+          "It helps in building connections to find new clients and opportunities.",
+          "It is only for finding full-time jobs.",
+          "It helps with managing project files."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "questionText": "A 'non-disclosure agreement' (NDA) is a contract that...",
+        "options": [
+          "Guarantees payment for a project.",
+          "Outlines the project scope.",
+          "Binds parties to confidentiality and restricts them from sharing sensitive information.",
+          "Specifies the project timeline."
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  }
+}

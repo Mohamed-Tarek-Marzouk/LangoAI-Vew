@@ -1,0 +1,87 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // --- Helper Functions ---
+
+    // Returns true if the user is authenticated.
+    function isUserAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Safely checks if the authenticated user has the 'isAdmin' flag set to true.
+    // The `exists()` check is crucial to prevent errors on new or incomplete user documents.
+    function isRequestingUserAdmin() {
+      return isUserAuthenticated() && exists(/databases/$(database)/documents/users/$(request.auth.uid)) && 
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.isAdmin == true;
+    }
+
+    // Returns true if the authenticated user is the owner of the document.
+    function isOwner(userId) {
+      return isUserAuthenticated() && request.auth.uid == userId;
+    }
+
+    // --- Global Collections ---
+
+    // System-wide settings can be read by anyone (for login page) but only written by admins.
+    match /system/{docId} {
+      allow read: if true;
+      allow write: if isRequestingUserAdmin();
+    }
+
+    // Shop items can be read by anyone if published, written only by admins.
+    match /shop/{itemId} {
+      allow read: if isRequestingUserAdmin() || resource.data.published == true;
+      allow write: if isRequestingUserAdmin();
+    }
+    
+    // Rewards config is admin-only.
+    match /rewards/{docId} {
+      allow read, write: if isRequestingUserAdmin();
+    }
+
+    // Onboarding questions are admin-only.
+    match /onboarding_questions/{questionId} {
+        allow read, write: if isRequestingUserAdmin();
+    }
+    
+    // User profiles can be managed by admins. Users can only edit their own profile.
+    match /users/{userId} {
+      allow read, write: if isRequestingUserAdmin();
+      allow get: if isOwner(userId);
+      // Users can update their own profile, but cannot change protected fields.
+      allow update: if isOwner(userId) && !("coins" in request.resource.data) && !("isAdmin" in request.resource.data) && !("streak" in request.resource.data);
+    }
+
+    // --- Nested Curriculum Collections ---
+
+    match /curriculums/{curriculumId} {
+      // Admins have full access. Authenticated users can read a curriculum if it's published.
+      allow read: if isRequestingUserAdmin() || (isUserAuthenticated() && resource.data.published == true);
+      allow write: if isRequestingUserAdmin();
+
+      match /units/{unitId} {
+        // Inherits read access from parent curriculum. Users can read units if the curriculum is published.
+        allow read: if isRequestingUserAdmin() || (isUserAuthenticated() && get(/databases/$(database)/documents/curriculums/$(curriculumId)).data.published == true);
+        allow write: if isRequestingUserAdmin();
+
+        match /lessons/{lessonId} {
+            // Inherits read access. Users can read lessons if the curriculum is published.
+            allow read: if isRequestingUserAdmin() || (isUserAuthenticated() && get(/databases/$(database)/documents/curriculums/$(curriculumId)).data.published == true);
+            allow write: if isRequestingUserAdmin();
+
+            // Games are admin-only. Read access for users is handled by backend functions.
+            match /games/{gameId} {
+                allow read, write: if isRequestingUserAdmin();
+            }
+        }
+      }
+      
+      // Level assessments are admin-only. Read access for users is handled by backend functions.
+      match /levelAssessments/{levelCode} {
+        allow read, write: if isRequestingUserAdmin();
+      }
+    }
+  }
+}
